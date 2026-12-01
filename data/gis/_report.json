@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-24T01:43:54.453636Z",
+ "fetched_at": "2026-12-01T04:46:44.056237Z",
  "datasets": {
   "mpa": {
    "code": "ds582",
@@ -297,7 +297,7 @@
   },
   "mpa-network": {
    "url": "https://wildlife.ca.gov/Conservation/Marine/MPAs/Network",
-   "bytes": 51362
+   "bytes": 51367
   },
   "Fishing_Ocean_Regulations_Fishing-Map_Central": {
    "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Central",
@@ -309,7 +309,7 @@
   },
   "Fishing_Ocean_Regulations_Fishing-Map_Northern": {
    "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Northern",
-   "bytes": 86683
+   "bytes": 87272
   },
   "Fishing_Ocean_Regulations_Fishing-Map_SF-Bay": {
    "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/SF-Bay",
@@ -337,7 +337,7 @@
   },
   "photo_yelloweye": {
    "url": "https://www.fisheries.noaa.gov/species/yelloweye-rockfish",
-   "bytes": 207242,
+   "bytes": 207173,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/yelloweye_rockfish.jpg"
   },
   "photo_cowcod": {
@@ -442,7 +442,7 @@
   },
   "photo_pachalibut": {
    "url": "https://www.fisheries.noaa.gov/species/pacific-halibut",
-   "bytes": 194619,
+   "bytes": 194620,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/900x600-pacific-halibut-noaa.jpg"
   },
   "photo_sanddab": {

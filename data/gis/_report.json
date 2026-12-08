@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T04:46:44.056237Z",
+ "fetched_at": "2026-12-08T03:37:17.201868Z",
  "datasets": {
   "mpa": {
    "code": "ds582",
@@ -248,8 +248,8 @@
     "long_ddm",
     "notes"
    ],
-   "count": 130,
-   "modified": 1794932439000,
+   "count": 132,
+   "modified": 1796233773000,
    "sample": [
     {
      "OBJECTID": 1,
@@ -257,7 +257,7 @@
      "county": "Humboldt",
      "lat_ddm": "40\u00b0 48.37' N",
      "long_ddm": "124\u00b0 9.678' W",
-     "notes": "None"
+     "notes": " "
     },
     {
      "OBJECTID": 2,
@@ -265,7 +265,7 @@
      "county": "Alameda",
      "lat_ddm": "37\u00b0 46.122' N",
      "long_ddm": "122\u00b0 17.473' W",
-     "notes": "None"
+     "notes": " "
     },
     {
      "OBJECTID": 3,
@@ -297,7 +297,7 @@
   },
   "mpa-network": {
    "url": "https://wildlife.ca.gov/Conservation/Marine/MPAs/Network",
-   "bytes": 51367
+   "bytes": 51389
   },
   "Fishing_Ocean_Regulations_Fishing-Map_Central": {
    "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Central",
@@ -337,7 +337,7 @@
   },
   "photo_yelloweye": {
    "url": "https://www.fisheries.noaa.gov/species/yelloweye-rockfish",
-   "bytes": 207173,
+   "bytes": 207096,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/yelloweye_rockfish.jpg"
   },
   "photo_cowcod": {
@@ -394,7 +394,7 @@
   },
   "photo_yellowtail": {
    "url": "https://www.fisheries.noaa.gov/species/yellowtail-rockfish",
-   "bytes": 181561,
+   "bytes": 181637,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/yellowtail-rockfish-noaa-cbnms.jpg"
   },
   "photo_vermilion": {
@@ -403,12 +403,12 @@
   },
   "photo_canary": {
    "url": "https://www.fisheries.noaa.gov/species/canary-rockfish",
-   "bytes": 191139,
+   "bytes": 191215,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/canary-rockfish-noaa-750x500.jpg"
   },
   "photo_bocaccio": {
    "url": "https://www.fisheries.noaa.gov/species/bocaccio",
-   "bytes": 194681,
+   "bytes": 194757,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/750x500-bocaccio_73_cm_edit.jpg"
   },
   "photo_starry": {
@@ -425,7 +425,7 @@
   },
   "photo_lingcod": {
    "url": "https://www.fisheries.noaa.gov/species/lingcod",
-   "bytes": 174637,
+   "bytes": 174713,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/900x600-lingcod-noaa.jpg"
   },
   "photo_cabezon": {
@@ -442,7 +442,7 @@
   },
   "photo_pachalibut": {
    "url": "https://www.fisheries.noaa.gov/species/pacific-halibut",
-   "bytes": 194620,
+   "bytes": 194618,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/900x600-pacific-halibut-noaa.jpg"
   },
   "photo_sanddab": {
@@ -472,7 +472,7 @@
   },
   "photo_widow": {
    "url": "https://www.fisheries.noaa.gov/species/widow-rockfish",
-   "bytes": 178158,
+   "bytes": 178234,
    "image": "https://www.fisheries.noaa.gov/s3/dam-migration/school-of-widow-rockfish-swfsc-fed.jpg"
   }
  }

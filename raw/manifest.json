@@ -1,134 +1,134 @@
 {
  "Fishing_Ocean_Regulations_Fishing-Map_Central": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Fishing-Map_Central.html",
-  "sha256": "3ab3de5bceb669bb719fac0973ac9b15a5c5a2850cf896b5847ab125c48b844b",
+  "sha256": "b176d9997742dc11469e073d66b27c8653f5b51b7a5771e36f2892712f8c3a8a",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Central"
  },
  "Fishing_Ocean_Regulations_Fishing-Map_Mendocino": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Fishing-Map_Mendocino.html",
-  "sha256": "495b532bfbbce3aca916e6c0288bd2010cdec738f4a2d4593f36c3d233115c3e",
+  "sha256": "521b913b3d96cfc1f508a1df859473a526c4b59e207eaa74397ef2751ea17955",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Mendocino"
  },
  "Fishing_Ocean_Regulations_Fishing-Map_Northern": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Fishing-Map_Northern.html",
-  "sha256": "55ae9fb77d7e1424753e53f00ad36df501c8da21da553c1d6eac253844f0f5b7",
+  "sha256": "68181eec3b98077c325e2292275739b842691a93d8362606ce7a1aad70891dc3",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Northern"
  },
  "Fishing_Ocean_Regulations_Fishing-Map_SF-Bay": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Fishing-Map_SF-Bay.html",
-  "sha256": "93ab4dc7fe5ace383fc852a173b01df87d4c6650247f05b276591adabf669d01",
+  "sha256": "8fa2e91fe2f96da30345e1926a34208c0e502e2c0acdb414a3bde5d5029a8cf6",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/SF-Bay"
  },
  "Fishing_Ocean_Regulations_Fishing-Map_San-Francisco": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Fishing-Map_San-Francisco.html",
-  "sha256": "3fa2b26210d8071513358536ddc58a5e2fa730cd8773f15d266261383459575e",
+  "sha256": "0b28f264197cb4d0e0943da29cb5a94e3c7e532a7bd3d570cd5368304892dfb8",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/San-Francisco"
  },
  "Fishing_Ocean_Regulations_Fishing-Map_Southern": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Fishing-Map_Southern.html",
-  "sha256": "9b548515e8cd7990d86fd76adbe5c98ccb3a67c19e61926d3f3a2e813c37f4a4",
+  "sha256": "2b94db21c98e46929cc8a677ff3e5537520c41921cc50de5772649fe85b947f5",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Southern"
  },
  "Fishing_Ocean_Regulations_Groundfish-Summary": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Groundfish-Summary.html",
-  "sha256": "7385cd55c4ecc900fee71fe8c19fdc9656299c80728272b0e5e8579c139c013c",
+  "sha256": "e0e7455422a93acdf92f55b8d073890ae42e343a093c3c6ec31b10e2cf2f6ffd",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary"
  },
  "Fishing_Ocean_Regulations_Inseason": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Inseason.html",
-  "sha256": "65fe7c8909a888ff28575c949ea50937242d7495956327681e9fbda2776d3eb1",
+  "sha256": "ae9ebcabe5b3dd54161f8f908539d096dccf418c72213f1fd2bb31f8f67fce03",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason"
  },
  "Fishing_Ocean_Regulations_Salmon": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/Fishing_Ocean_Regulations_Salmon.html",
-  "sha256": "27178da43921999707a23d2eff6f32312811012abd03c09faf651c3aaed99fc6",
+  "sha256": "fae20df992867b7b8cc40a8972764a613f0d5abfb8fc8eb8f3883f1d6c460c4d",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Salmon"
  },
  "ccr-632": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/ccr-632.html",
   "sha256": "49ce9595c8934879eb7f60e69e0d7d91d8ee7f760c1dab3f7a012fcd759e65af",
   "url": "https://www.law.cornell.edu/regulations/california/14-CCR-632"
  },
  "groundfish-summary": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/groundfish-summary.html",
-  "sha256": "a2cbd95929683951160b6d9c8ccc1f6a891988ce857f0005bfca6902939d3126",
+  "sha256": "b118dae9328dc38837cab5a02c293f357de1305e465f4c3481521e153303e162",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary"
  },
  "inseason": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/inseason.html",
-  "sha256": "005cc15c7ec1d1ed6f9ebf8265baf4e56552c87c18f2662e6d3d731681978c5b",
+  "sha256": "0333a96c8761c2d3bca9c2048b16abe9367d2d509775aa34cb49249c34c287e7",
   "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason"
  },
  "mpa-network": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/mpa-network.html",
-  "sha256": "617b31fedb59b38cbfd35dccdd668f136c0c87218fb2bc09c70e67a1cf302ea4",
+  "sha256": "0243b8fab79a116b1cedff24754f9466c0b055cb8bcd761539ac6cbf6c292e24",
   "url": "https://wildlife.ca.gov/Conservation/Marine/MPAs/Network"
  },
  "ocean-index": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/ocean-index.html",
-  "sha256": "98003b11c6a87a9a1e00626935992a39c9f222458258f1d9c286e4a4c3e0c562",
+  "sha256": "298d4139be5133be95132bfeed66423262dfbb03a0854780d235fffe3a0aad7e",
   "url": "https://wildlife.ca.gov/Fishing/Ocean"
  },
  "photo_bocaccio": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_bocaccio.html",
-  "sha256": "56916010b26465e560911cdb241127f2f4b31aefa5694db7664a8d4bacc83582",
+  "sha256": "b27884fa13650e2a7ca207e94b6fbcd205f30baf8cd323e10764c645caad5ccd",
   "url": "https://www.fisheries.noaa.gov/species/bocaccio"
  },
  "photo_canary": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_canary.html",
-  "sha256": "a139b0a448a7ac2e50c5a2c40eb52cc1705a5a2e22b845b002de805746b9790b",
+  "sha256": "024d06001c2d17c980fde00dad2b1de2cdf8be35b4af41e8926cae39568a2c15",
   "url": "https://www.fisheries.noaa.gov/species/canary-rockfish"
  },
  "photo_lingcod": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_lingcod.html",
-  "sha256": "9837ed018ebea64fc69913a26995ce58e4eb5b712e96fe0926cfbb17d3dedc1d",
+  "sha256": "c35224b55ec9ed8007a1a50ef7d0d27dfa57227f5c306b81efbb90155ba0a01e",
   "url": "https://www.fisheries.noaa.gov/species/lingcod"
  },
  "photo_pachalibut": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_pachalibut.html",
-  "sha256": "f3bf4316239da57d4179b86cd44d66cdf479a39582ab84f8d2b1cc6bf7664ce4",
+  "sha256": "a2fa39d980770cb442e49e30e2f005d8e15c27e70b09b169af937c4ccc1bc594",
   "url": "https://www.fisheries.noaa.gov/species/pacific-halibut"
  },
  "photo_petrale": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_petrale.html",
-  "sha256": "14730f0e6b6196952b6aedf8ec3aeac5dd38ffacb8d7c1c435b593f8c4ad2757",
+  "sha256": "d1c43e699e0b7dc34e8995bf6c3a8efbde1100a00c9a3fd47040ad7ea3f5d759",
   "url": "https://www.fisheries.noaa.gov/species/petrale-sole"
  },
  "photo_widow": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_widow.html",
-  "sha256": "09e25481983c167750d8fa88888cb347270aa8a42e3fdec277abb885ae591af6",
+  "sha256": "91d51aad18d85a8d6c8cd04974b05f24d0afc87a1aecb86950cde6f071c30f6a",
   "url": "https://www.fisheries.noaa.gov/species/widow-rockfish"
  },
  "photo_yelloweye": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_yelloweye.html",
-  "sha256": "010069bc1cf6b50208dc17ccf71309e30ca9a3b2f116d9c59f0961fbe69622a7",
+  "sha256": "b7a9cd2af0fa55190b7643335385fa239bfbff733b582f815226d0b2c2ed5ae1",
   "url": "https://www.fisheries.noaa.gov/species/yelloweye-rockfish"
  },
  "photo_yellowtail": {
-  "fetched_at": "2026-12-01T04:46:44.056237Z",
+  "fetched_at": "2026-12-28T23:51:16.696898Z",
   "file": "raw/pages/photo_yellowtail.html",
-  "sha256": "5ee0c4ddbdba9e558d76da84c8d9c47e036a4e912cdcebf70e08babde5ec3759",
+  "sha256": "3fb4f5f0d39a2bd25f1859bcb42876b7dba3b3122e39e12b3faf339eb3d9698d",
   "url": "https://www.fisheries.noaa.gov/species/yellowtail-rockfish"
  }
 }
